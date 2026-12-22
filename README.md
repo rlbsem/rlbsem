@@ -18,6 +18,8 @@ Explore **14 browser-based investigations across 24 evidence cases**. Trace sour
 
 <a href="https://rlbsem.github.io/enterprise-revenue-systems-lab/"><img src="https://raw.githubusercontent.com/rlbsem/enterprise-revenue-systems-lab/617dfe52a6fb6c64246e321c95db4aedb5ffa4d4/docs/images/integration-economics/font-fix/economics-integration-desktop.png" alt="Actual Engineering Evidence Lab interface showing enterprise integration architecture and cost decisions" width="760"/></a>
 
+*Captured integration economics investigation from an earlier Lab version.*
+
 **Explore by engineering focus**
 
 - **Enterprise architecture and integration:** [Integration economics](https://rlbsem.github.io/enterprise-revenue-systems-lab/?case=economics-integration) · [Change assurance](https://rlbsem.github.io/enterprise-revenue-systems-lab/?case=estate-assurance) · [Acquisition governance](https://rlbsem.github.io/enterprise-revenue-systems-lab/?case=acquisition-governance)
