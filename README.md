@@ -78,7 +78,7 @@ Governed CRM decisions, account intelligence, durable delivery and model release
 <tr>
 <td valign="top" width="50%"><a href="https://github.com/rlbsem/customer-signal-activation"><img src="assets/projects/customer-signal.svg" width="100%" alt="Customer Signal &amp; Activation architecture diagram"/></a><p><strong><a href="https://github.com/rlbsem/customer-signal-activation">Customer Signal &amp; Activation</a></strong></p>
 <p>Resolve customer identity, permission and CRM ownership; coordinate lifecycle journeys and controlled experiments with warehouse feedback.</p>
-<p><strong>Evidence:</strong> Native Salesforce/Snowflake synthetic round-trip; 443 local tests.</p>
+<p><strong>Evidence:</strong> Native Salesforce and Snowflake synthetic round-trip; 443 local tests.</p>
 <p><a href="https://github.com/rlbsem/customer-signal-activation/blob/main/docs/evidence/connected-integration/README.md">Native integration evidence</a> · <a href="docs/engineering-reference.md#customer-signal--activation">Technical details</a></p></td>
 <td valign="top" width="50%"><a href="https://github.com/rlbsem/gtm-pipeline-orchestration"><img src="assets/projects/gtm-pipeline.svg" width="100%" alt="GTM Pipeline Orchestration architecture diagram"/></a><p><strong><a href="https://github.com/rlbsem/gtm-pipeline-orchestration">GTM Pipeline Orchestration</a></strong></p>
 <p>Turn dated buying signals and AI research into evidence-backed account priorities, reviewed seller actions, routing and measurable pipeline.</p>
