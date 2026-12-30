@@ -64,12 +64,12 @@ Executed outcomes and independently checkable records. Each case identifies what
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/rlbsem/martech-estate-impact/blob/main/docs/evidence/change-assurance/README.md"><img width="100%" alt="Actual local PostgreSQL enterprise change assurance console" src="https://raw.githubusercontent.com/rlbsem/martech-estate-impact/11890321d8cd6c164da236cad7896d00b6e0938e/docs/evidence/change-assurance/run-03/browser/estate-desktop.png"/></a><p><strong>Enterprise change assurance</strong><br/>Actual local PostgreSQL console; multi-company dependencies and review gates.</p></td>
-<td width="50%" valign="top"><a href="https://github.com/rlbsem/enterprise-agent-runtime-evaluation/blob/main/docs/live-release-acceptance.md"><img width="100%" alt="Actual local AI model release evidence viewer" src="https://raw.githubusercontent.com/rlbsem/enterprise-agent-runtime-evaluation/eeb3ab51b10c4e2dd5aa6f01254042f5a5990b4d/docs/images/live-release/release-review-desktop.png"/></a><p><strong>AI release and rollback</strong><br/>Actual local model evaluation evidence viewer with preserved failures.</p></td>
+<td width="50%" valign="top"><a href="https://github.com/rlbsem/martech-estate-impact/blob/main/docs/evidence/change-assurance/README.md"><img width="100%" alt="Actual local PostgreSQL enterprise change assurance console presentation" src="https://raw.githubusercontent.com/rlbsem/martech-estate-impact/04c738aee432df9c1b6d764c15699c714eee8b39/docs/evidence/console-redesign/after-estate-1440.png"/></a><p><strong>Enterprise change assurance</strong><br/>Actual local PostgreSQL console presentation; multi-company dependencies and review gates.</p></td>
+<td width="50%" valign="top"><a href="https://github.com/rlbsem/enterprise-agent-runtime-evaluation/blob/main/docs/live-release-acceptance.md"><img width="100%" alt="Actual local AI model release evidence viewer presentation" src="https://raw.githubusercontent.com/rlbsem/enterprise-agent-runtime-evaluation/111138be7080b8f253dfd07d1ecc5366d5404c61/docs/evidence/console-redesign/after-desktop-1440.png"/></a><p><strong>AI release and rollback</strong><br/>Actual local model evaluation evidence viewer presentation with preserved failures.</p></td>
 </tr>
 </table>
 
-*Actual local screenshots from documented synthetic workflows; not production deployments or native vendor-console captures.*
+*Actual local presentation screenshots from documented synthetic workflows; not production deployments or native vendor-console captures. Historical acceptance artifacts remain preserved separately.*
 
 ### [Salesforce and Snowflake: recover an uncertain CRM write](https://github.com/rlbsem/customer-signal-activation/blob/main/docs/evidence/connected-integration/README.md)
 
@@ -114,7 +114,7 @@ PostgreSQL-governed permits, bounded queues and durable receiver receipts were t
 
 Explore **14 interactive investigations and 24 evidence cases** covering real enterprise engineering problems: what went wrong, how the system handled it, and what the recorded execution proves.
 
-<a href="https://rlbsem.github.io/enterprise-revenue-systems-lab/"><img src="https://raw.githubusercontent.com/rlbsem/enterprise-revenue-systems-lab/617dfe52a6fb6c64246e321c95db4aedb5ffa4d4/docs/images/integration-economics/font-fix/economics-integration-desktop.png" alt="Actual Engineering Evidence Lab interface showing enterprise integration architecture and cost decisions" width="760"/></a>
+<a href="https://rlbsem.github.io/enterprise-revenue-systems-lab/"><img src="https://raw.githubusercontent.com/rlbsem/enterprise-revenue-systems-lab/733b2fc7c2f86ce7a2f974f3ea47c8af7b2a676f/docs/evidence/console-redesign/after-seller-1440.png" alt="Actual Engineering Evidence Lab interface showing fourteen investigations, seller authority evidence, and provenance controls" width="760"/></a>
 
 *Actual captured Lab interface. The hosted site is a read-only evidence explorer; execution and reproduction are documented in the linked repositories.*
 
